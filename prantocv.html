@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pranto Shil — CV</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <style>
+    *,*::before,*::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --ink:#0f0e0c;
+      --cream:#f7f4ee;
+      --gold:#c9a84c;
+      --rust:#b85c38;
+      --slate:#4a5568;
+      --light:#e8e3d9;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.6;
+    }
+
+    /* HERO */
+    .hero {
+      background: var(--ink);
+      color: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .hero-text {
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-tag {
+      font-size: 11px;
+      letter-spacing: .25em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .hero-name {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(45px,5vw,75px);
+      font-weight: 700;
+    }
+
+    .hero-name em {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .hero-title {
+      margin-top: 10px;
+      font-size: 14px;
+      opacity: .7;
+    }
+
+    .hero-divider {
+      width: 40px;
+      height: 2px;
+      background: var(--gold);
+      margin: 15px 0;
+    }
+
+    .hero-summary {
+      max-width: 420px;
+      font-size: 14px;
+      opacity: .8;
+    }
+
+    .hero-contacts {
+      margin-top: 20px;
+      font-size: 13px;
+      opacity: .8;
+    }
+
+    .hero-photo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-frame {
+      width: 280px;
+      height: 360px;
+      border: 2px solid rgba(201,168,76,.4);
+      padding: 6px;
+    }
+
+    .photo-wrap {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+
+    /* BANNER */
+    .banner {
+      background: var(--ink);
+      color: var(--cream);
+      text-align: center;
+      padding: 20px;
+      font-style: italic;
+    }
+
+    /* CONTENT */
+    .content {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 30px;
+      display: grid;
+      grid-template-columns: 1fr 280px;
+      gap: 50px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .edu-card {
+      border-left: 2px solid var(--light);
+      padding-left: 15px;
+      margin-bottom: 20px;
+    }
+
+    .edu-degree {
+      font-weight: bold;
+    }
+
+    .edu-institution {
+      color: var(--slate);
+    }
+
+    .sidebar-title {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .skill-pill {
+      display: inline-block;
+      border: 1px solid var(--ink);
+      padding: 4px 10px;
+      margin: 3px;
+      font-size: 12px;
+    }
+
+    .skill-pill.highlight {
+      background: var(--ink);
+      color: var(--gold);
+    }
+
+    .hobby {
+      font-size: 13px;
+      margin: 5px 0;
+    }
+
+    @media(max-width:768px){
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .hero-photo {
+        display: none;
+      }
+      .content {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="hero">
+
+  <div class="hero-text">
+    <p class="hero-tag">Curriculum Vitae</p>
+
+    <h1 class="hero-name">Pranto<br><em>Shil</em></h1>
+
+    <p class="hero-title">Computer Science Student & Home Tutor</p>
+
+    <div class="hero-divider"></div>
+
+    <p class="hero-summary">
+      A motivated Computer Science & Engineering student passionate about programming, problem solving, and teaching students with clarity and dedication.
+    </p>
+
+    <div class="hero-contacts">
+      📍 Chattogram, Bangladesh <br>
+      📞 01821029240 <br>
+      ✉️ prantoshil992@gmail.com
+    </div>
+  </div>
+
+  <!-- PHOTO -->
+  <div class="hero-photo">
+    <div class="photo-frame">
+      <div class="photo-wrap">
+        <img src="IMG_0015.JPG.jpeg" alt="Pranto Shil Photo">
+      </div>
+    </div>
+  </div>
+
+</header>
+
+<div class="banner">Code is craft. Teaching is art. I pursue both.</div>
+
+<main class="content">
+
+  <!-- LEFT SIDE -->
+  <div>
+
+    <section>
+      <h2 class="section-title">Education</h2>
+
+      <div class="edu-card">
+        <h3 class="edu-degree">B.Sc. in Computer Science & Engineering</h3>
+        <p class="edu-institution">Premier University, Chattogram (2024 — Present)</p>
+      </div>
+
+      <div class="edu-card">
+        <h3 class="edu-degree">HSC (Science)</h3>
+        <p class="edu-institution">Uttar Kattali Alhaz Mostafa Hakim College — GPA 4.42</p>
+      </div>
+
+      <div class="edu-card">
+        <h3 class="edu-degree">SSC (Science)</h3>
+        <p class="edu-institution">Kattali Nurul Hoque Chowdhury High School — GPA 5.00</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">About Me</h2>
+      <p>
+        I am a dedicated CSE student with 3+ years of teaching experience.
+        I enjoy explaining complex topics simply and building strong fundamentals in students.
+        My goal is to become a skilled software engineer and contribute to impactful software projects.
+      </p>
+    </section>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <aside>
+
+    <h3 class="sidebar-title">Skills</h3>
+    <span class="skill-pill highlight">C</span>
+    <span class="skill-pill highlight">C++</span>
+    <span class="skill-pill">Data Structures</span>
+    <span class="skill-pill">ICT</span>
+    <span class="skill-pill">Math</span>
+    <span class="skill-pill">Physics</span>
+    <span class="skill-pill highlight">Teaching (3+ yrs)</span>
+
+    <h3 class="sidebar-title" style="margin-top:20px;">Languages</h3>
+    <p>Bangla (Native)</p>
+    <p>English (Proficient)</p>
+    <p>Hindi (Conversational)</p>
+
+    <h3 class="sidebar-title" style="margin-top:20px;">Interests</h3>
+    <div class="hobby">🥁 Tabla Playing</div>
+    <div class="hobby">📚 Teaching & Mentoring</div>
+    <div class="hobby">💻 Learning Technology</div>
+
+  </aside>
+
+</main>
+
+</body>
+</html>
